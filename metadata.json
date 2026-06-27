@@ -1,0 +1,6 @@
+{
+  "name": "HAMEED ULLAH EARN",
+  "description": "A high-fidelity premium earning portal with glassmorphism UI, secure login, lucky spin, daily tasks, level milestones, wallet (EasyPaisa/JazzCash), referral structure, and a comprehensive admin control suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
